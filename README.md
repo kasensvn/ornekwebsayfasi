@@ -1,0 +1,2 @@
+# ornekwebsayfasi
+örnek web sayfası
